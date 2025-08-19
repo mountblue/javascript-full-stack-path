@@ -2,7 +2,7 @@
 
 ## 1. Basics
 
-Start with [Learn to Code HTML and CSS by Shay Howe](https://learn.shayhowe.com/)
+Start with <a href="https://learn.shayhowe.com/" target="_blank">Learn to Code HTML and CSS by Shay Howe</a>
 
 In particular read the following sections and complete the exercises.
 
@@ -20,88 +20,88 @@ Advanced HTML & CSS
 * Lesson 4: Responsive Web Design
 
 Resources for Web Development for any Topic:
-[Mozilla Web Docs](https://developer.mozilla.org/en-US/)
+[<a href="https://developer.mozilla.org/en-US/" target="_blank">Mozilla Web Docs</a>]
 
 CSS Reference:
-[A Visual Reference to CSS](https://cssreference.io/)
+[<a href="https://cssreference.io/" target="_blank">A Visual Reference to CSS</a>]
 
 ### Optional Resources
 
 Do any 1, Refer others
 
-[https://www.udacity.com/course/intro-to-html-and-css--ud001](https://www.udacity.com/course/intro-to-html-and-css--ud001)
+<a href="https://www.udacity.com/course/intro-to-html-and-css--ud001" target="_blank">https://www.udacity.com/course/intro-to-html-and-css--ud001</a>
 
-[https://dash.generalassemb.ly/](https://dash.generalassemb.ly/)
+<a href="https://dash.generalassemb.ly/" target="_blank">https://dash.generalassemb.ly/</a>
 
-[https://learn.shayhowe.com/](https://learn.shayhowe.com/)
+<a href="https://learn.shayhowe.com/" target="_blank">https://learn.shayhowe.com/</a>
 
-[https://marksheet.io/](https://marksheet.io/)
+<a href="https://marksheet.io/" target="_blank">https://marksheet.io/</a>
 
-[https://www.internetingishard.com/html-and-css/](https://www.internetingishard.com/html-and-css/)
+<a href="https://www.internetingishard.com/html-and-css/" target="_blank">https://www.internetingishard.com/html-and-css/</a>
 
 ## 2. CSS Selectors
 
-[https://www.educative.io/edpresso/what-are-css-selectors](https://www.educative.io/edpresso/what-are-css-selectors)
+<a href="https://www.educative.io/edpresso/what-are-css-selectors" target="_blank">https://www.educative.io/edpresso/what-are-css-selectors</a>
 
-[https://css-tricks.com/how-css-selectors-work/](https://css-tricks.com/how-css-selectors-work/)
+<a href="https://css-tricks.com/how-css-selectors-work/" target="_blank">https://css-tricks.com/how-css-selectors-work/</a>
 
 ## 3. Box Model
 
-[https://css-tricks.com/the-css-box-model/](https://css-tricks.com/the-css-box-model/)
+<a href="https://css-tricks.com/the-css-box-model/" target="_blank">https://css-tricks.com/the-css-box-model/</a>
 
 ## 4. Flexbox
 
 Resources:
-- [CSS Flex Video](https://www.youtube.com/watch?v=JJSoEo8JSnc)
-- [https://css-tricks.com/snippets/css/a-guide-to-flexbox/](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- <a href="https://www.youtube.com/watch?v=JJSoEo8JSnc" target="_blank">CSS Flex Video</a>
+- <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank">https://css-tricks.com/snippets/css/a-guide-to-flexbox/</a>
 
 Play the games to practice:
-- [https://flexboxfroggy.com/](https://flexboxfroggy.com/)
-- [http://www.flexboxdefense.com/](http://www.flexboxdefense.com/)
+- <a href="https://flexboxfroggy.com/" target="_blank">https://flexboxfroggy.com/</a>
+- <a href="http://www.flexboxdefense.com/" target="_blank">http://www.flexboxdefense.com/</a>
 
 
 ## 5. Grid
 
 Resources:
-- [CSS Grid Video](https://www.youtube.com/watch?v=jV8B24rSN5o)
+- <a href="https://www.youtube.com/watch?v=jV8B24rSN5o" target="_blank">CSS Grid Video</a>
 
 Play the game to practice:
-- [CSS Grid Garden - Game](https://cssgridgarden.com/)
+- <a href="https://cssgridgarden.com/" target="_blank">CSS Grid Garden - Game</a>
 
 ## 6. CSS Units
 
-- [https://css-tricks.com/the-lengths-of-css/](https://css-tricks.com/the-lengths-of-css/)
-- [https://css-tricks.com/building-resizeable-components-relative-css-units/](https://css-tricks.com/building-resizeable-components-relative-css-units/)
+- <a href="https://css-tricks.com/the-lengths-of-css/" target="_blank">https://css-tricks.com/the-lengths-of-css/</a>
+- <a href="https://css-tricks.com/building-resizeable-components-relative-css-units/" target="_blank">https://css-tricks.com/building-resizeable-components-relative-css-units/</a>
 
 ## 7. CSS Specificity
 
 ## 8. Layout Drills
 
-[https://gitlab.com/mountblue/js/css-layout-drills](https://gitlab.com/mountblue/js/css-layout-drills)
+<a href="https://gitlab.com/mountblue/js/css-layout-drills" target="_blank">https://gitlab.com/mountblue/js/css-layout-drills</a>
 
-Create a [codepen](https://codepen.io/) collection with solutions for all problems and submit the Codepen collection URL
+Create a <a href="https://codepen.io/" target="_blank">codepen</a> collection with solutions for all problems and submit the Codepen collection URL
 
 NOTE: Each problem can have multiple solutions. Also, ignore the `div` numbers, they have been used for illustrations only.
 
 ## 9. CSS Media Queries
 
-- [https://css-tricks.com/css-media-queries/](https://css-tricks.com/css-media-queries/)
-- [https://css-tricks.com/logic-in-media-queries/](https://css-tricks.com/logic-in-media-queries/)
+- <a href="https://css-tricks.com/css-media-queries/" target="_blank">https://css-tricks.com/css-media-queries/</a>
+- <a href="https://css-tricks.com/logic-in-media-queries/" target="_blank">https://css-tricks.com/logic-in-media-queries/</a>
 
 ## 10. Responsive Drills
 
-[https://gitlab.com/mountblue/js/responsive-layout-drill](https://gitlab.com/mountblue/js/responsive-layout-drill)
+<a href="https://gitlab.com/mountblue/js/responsive-layout-drill" target="_blank">https://gitlab.com/mountblue/js/responsive-layout-drill</a>
 
 Create a Codepen collection with solutions and submit the collection URL
 
 ## 11. Code Walkthrough of an Entire Project
 
-[https://www.youtube.com/watch?v=Wm6CUkswsNw](https://www.youtube.com/watch?v=Wm6CUkswsNw)
+<a href="https://www.youtube.com/watch?v=Wm6CUkswsNw" target="_blank">https://www.youtube.com/watch?v=Wm6CUkswsNw</a>
 
 ## 12. Project I: Green Tree Initiative
 
-* Project Adobe XD wireframes - [Wireframes](https://xd.adobe.com/spec/a75faa97-2d9f-401c-6140-8fac4a6601aa-d16e/grid/)
-* Project assets - [Assets](https://drive.google.com/drive/folders/1raP7YpOF4knQnX7UWOYJYoTU4KSGJAyy?usp=share_link)
+* Project Adobe XD wireframes - <a href="https://xd.adobe.com/spec/a75faa97-2d9f-401c-6140-8fac4a6601aa-d16e/grid/" target="_blank">Wireframes</a>
+* Project assets - <a href="https://drive.google.com/drive/folders/1raP7YpOF4knQnX7UWOYJYoTU4KSGJAyy?usp=share_link" target="_blank">Assets</a>
 
 Build the two pages - home page and donation page.
 
